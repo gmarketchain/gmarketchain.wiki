@@ -54,9 +54,9 @@ GMarket eliminates these issues by leveraging blockchain technology:
 - **ERC-20:** For implementing the system’s internal currency.
 
 ### Contract Structure:
-1. **GMarketAuction.sol:** Manages lot creation, cancellation, and completion.
-2. **GMarketGameInventory.sol:** Implements game inventories using ERC-1155.
-3. **GMarketCoin.sol:** Represents the platform’s internal ERC-20 token.
+1. [GMarketAuction.sol](https://github.com/gmarketchain/gmarketchain/blob/main/backend/contracts/auction/GMarketAuction.sol): Manages lot creation, cancellation, and completion.
+2. [GMarketGameInventory.sol](https://github.com/gmarketchain/gmarketchain/blob/main/backend/contracts/inventory/GMarketGameInventory.sol): Implements game inventories using ERC-1155.
+3. [GMarketCoin.sol](https://github.com/gmarketchain/gmarketchain/blob/main/backend/contracts/coin/GMarketCoin.sol): Represents the platform’s internal ERC-20 token.
 
 ## Advantages
 - **Universality:** The platform supports various games and assets.
